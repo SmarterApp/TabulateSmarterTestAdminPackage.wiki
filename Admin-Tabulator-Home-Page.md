@@ -1,1 +1,1 @@
-Welcome to the TabulateSmarterTestAdminPackage wiki!
+This is a different page than the home page.
