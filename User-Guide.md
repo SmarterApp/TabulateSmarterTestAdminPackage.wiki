@@ -5,6 +5,8 @@ Multiple input packages may be specified in which case the output is the aggrega
 
 By default the tool processes only test administration packages as determined by the @purpose attribute on the root <testspecification> element in the file. All other .xml files are skipped. The -scoring option will cause it to tabulate scoring packages and ignore all other package types.
 
+The tool must be run on a Windows machine.
+
 ## Command-line parameters:
 **-i \<input filename\>**  
 Specifies an input filename which should be the name of a test administration or test reporting package. The Filename may include wildcards in which case all matching files will be processed. If the filename is a .zip then all .xml files in the .zip will be processed regardless of their path within the .zip file. The -i parameter may be repeated to process multiple input sources.
@@ -23,3 +25,5 @@ If a content tabulator stimuli output file is specified, input test packages wil
 
 **-sv**  
 If this flag is present and both cs and ci arguments are provided, the tabulator will  write cross tabulation errors for stimuli versions"
+
+## Sample Command Line Input
